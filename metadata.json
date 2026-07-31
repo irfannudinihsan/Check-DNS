@@ -1,0 +1,6 @@
+{
+  "name": "Check DNS",
+  "description": "A dark-themed network diagnostics utility and terminal client, supporting real-time DNS queries, IP geolocation audits, port scans, and URL filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
